@@ -92,7 +92,8 @@ dump.rdb
 # AI Models (large files)
 *.model
 *.bin
-models/
+/models/
+!/backend/app/models/
 
 # Temporary files
 *.tmp
